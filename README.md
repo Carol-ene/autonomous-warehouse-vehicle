@@ -1,6 +1,5 @@
 # Autonomous Warehouse Management Vehicle (NXP AIM 2025)
 
-
 A ROS 2 package that drives the [NXP MR-B3RB](https://nxp.gitbook.io/mr-b3rb) rover through a warehouse on its own.
 The rover maps the space, finds the shelves, identifies the objects on them and reads their QR codes.
 It was built for the NXP AIM India 2025 warehouse challenge and extends
@@ -80,6 +79,11 @@ ros2 run b3rb_ros_aim_india visualize
 ```
 
 To turn off the progress table window, set `PROGRESS_TABLE_GUI = False` in `b3rb_ros_warehouse.py`.
+
+## Contributors
+
+- [Carol-ene](https://github.com/Carol-ene)
+- Ishan Singh
 
 ## License
 
