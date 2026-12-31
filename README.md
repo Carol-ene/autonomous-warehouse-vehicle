@@ -1,6 +1,5 @@
 # Autonomous Warehouse Management Vehicle (NXP AIM 2025)
 
-**Collaborator: Ishan singh**
 
 A ROS 2 package that drives the [NXP MR-B3RB](https://nxp.gitbook.io/mr-b3rb) rover through a warehouse on its own.
 The rover maps the space, finds the shelves, identifies the objects on them and reads their QR codes.
